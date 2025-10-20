@@ -30,7 +30,7 @@ const Navbar = () => {
 
       return () => clearTimeout(timeout)
     }
-  }, [isRouting])
+  }, [path, isRouting])
   return (
     <div className="w-full h-[100px] md:h-[65px] fixed top-0 shadow-lg bg-transparent z-[50] px-4 md:px-10">
       <div className="w-full h-full flex items-center justify-center md:justify-between m-auto">

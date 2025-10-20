@@ -16,7 +16,7 @@ const AnimatedNumbers = ({ target} : {target: number}) => {
             }, 20)
         return () => clearInterval(intervalId)
         }, 50)
-    }, [target])
+    }, [target, current])
   return <div className='font-bold text-6xl text-[#FFD700]'>{current}</div>
 }
 
